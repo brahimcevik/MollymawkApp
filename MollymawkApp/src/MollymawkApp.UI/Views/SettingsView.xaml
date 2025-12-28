@@ -60,7 +60,7 @@
                 <CheckBox Content="Use Azure Cognitive Services TTS (Requires API Key)" 
                          IsChecked="{Binding UseAzureTts}" 
                          Margin="0,0,0,15" 
-                         Style="{StaticResource CheckBoxStyle}"/>
+                         Style="{StaticResource BodyText}"/>
 
                 <Grid Margin="0,0,0,15" IsEnabled="{Binding UseAzureTts}">
                     <Grid.ColumnDefinitions>
@@ -95,7 +95,7 @@
                 <CheckBox Content="Enable Background Noise (Expert Level)" 
                          IsChecked="{Binding EnableBackgroundNoise}" 
                          Margin="0,0,0,15" 
-                         Style="{StaticResource CheckBoxStyle}"/>
+                         Style="{StaticResource BodyText}"/>
 
                 <TextBlock Text="Azure TTS provides higher quality voices and precise audio completion events. Leave unchecked to use Windows TTS (offline)." 
                           Style="{StaticResource BodyText}" 

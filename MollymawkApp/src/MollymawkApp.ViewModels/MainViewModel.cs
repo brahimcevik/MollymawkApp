@@ -107,19 +107,9 @@ namespace MollymawkApp.ViewModels
 
         private async void NavigateToSettings()
         {
-            try
-            {
-                MollymawkApp.Core.Services.SimpleLogger.Log("MainViewModel: NavigateToSettings started");
-                var vm = _services.GetRequiredService<SettingsViewModel>();
-                await vm.LoadAsync();
-                CurrentView = vm;
-                MollymawkApp.Core.Services.SimpleLogger.Log("MainViewModel: NavigateToSettings completed");
-            }
-            catch (Exception ex)
-            {
-                MollymawkApp.Core.Services.SimpleLogger.LogError("MainViewModel: NavigateToSettings failed", ex);
-                // System.Windows.MessageBox.Show($"Navigation Error: {ex.Message}", "Error");
-            }
+            var vm = _services.GetRequiredService<SettingsViewModel>();
+            await vm.LoadAsync();
+            CurrentView = vm;
         }
     }
 }

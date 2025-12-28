@@ -34,12 +34,7 @@ namespace MollymawkApp.Core.Services
             var errorMessage = $"[ERROR] {message}";
             if (ex != null)
             {
-                errorMessage += $"\nException: {ex.GetType().Name}: {ex.Message}";
-                if (ex.InnerException != null)
-                {
-                    errorMessage += $"\nInner Exception: {ex.InnerException.Message}";
-                }
-                errorMessage += $"\nStackTrace: {ex.StackTrace}";
+                errorMessage += $"\nException: {ex.GetType().Name}: {ex.Message}\nStackTrace: {ex.StackTrace}";
             }
             Log(errorMessage);
         }

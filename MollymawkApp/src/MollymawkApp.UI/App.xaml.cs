@@ -20,17 +20,7 @@ namespace MollymawkApp.UI
 
         public App()
         {
-            DispatcherUnhandledException += App_DispatcherUnhandledException;
             Services = ConfigureServices();
-        }
-
-        private void App_DispatcherUnhandledException(object sender, System.Windows.Threading.DispatcherUnhandledExceptionEventArgs e)
-        {
-            MollymawkApp.Core.Services.SimpleLogger.LogError("FATAL CRASH: Unhandled Exception", e.Exception);
-            System.IO.File.WriteAllText("fatal_crash.txt", $"Time: {DateTime.Now}\nException: {e.Exception.Message}\n\nStack Trace:\n{e.Exception.StackTrace}");
-            MessageBox.Show($"Fatal Error: {e.Exception.Message}", "Crash", MessageBoxButton.OK, MessageBoxImage.Error);
-            e.Handled = true; // Try to prevent immediate termination to show message
-            Shutdown();
         }
 
         private static IServiceProvider ConfigureServices()
