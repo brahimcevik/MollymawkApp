@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "r5tDkFLDu7k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\icevik\\Documents\\a\\MollymawkApp\\src\\MollymawkApp.Core\\MollymawkApp.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\icevik\\.nuget\\packages\\system.speech\\10.0.1\\system.speech.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

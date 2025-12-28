@@ -1,0 +1,15 @@
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\bin\Debug\net8.0-windows\MollymawkApp.ViewModels.deps.json
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\bin\Debug\net8.0-windows\MollymawkApp.ViewModels.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\bin\Debug\net8.0-windows\MollymawkApp.ViewModels.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\bin\Debug\net8.0-windows\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\bin\Debug\net8.0-windows\MollymawkApp.Core.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.csproj.AssemblyReference.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.AssemblyInfoInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.AssemblyInfo.cs
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.csproj.CoreCompileInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\Mollymaw.D040029D.Up2Date
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\refint\MollymawkApp.ViewModels.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\MollymawkApp.ViewModels.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\obj\Debug\net8.0-windows\ref\MollymawkApp.ViewModels.dll

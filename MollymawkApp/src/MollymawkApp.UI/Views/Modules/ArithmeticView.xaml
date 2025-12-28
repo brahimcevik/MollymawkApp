@@ -1,0 +1,67 @@
+<UserControl x:Class="MollymawkApp.UI.Views.Modules.ArithmeticView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:MollymawkApp.ViewModels.Modules;assembly=MollymawkApp.ViewModels"
+             mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance Type=vm:ArithmeticViewModel}"
+             Background="#1E1E1E">
+    <UserControl.Resources>
+        <Style TargetType="TextBlock" BasedOn="{StaticResource BaseText}"/>
+    </UserControl.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Background="{StaticResource SurfaceBrush}" Padding="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="{Binding Title}" Style="{StaticResource Header1}"/>
+                <TextBlock Grid.Column="1" Text="{Binding ScoreText}" Style="{StaticResource Header2}" Foreground="{StaticResource SuccessBrush}"/>
+            </Grid>
+        </Border>
+
+        <!-- Game Area -->
+        <Grid Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <StackPanel Width="600">
+                
+                <!-- Start Screen -->
+                <StackPanel Visibility="{Binding IsGameRunning, Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+                     <Button Command="{Binding StartCommand}" Content="START TEST" Style="{StaticResource PrimaryButton}" Margin="0"/>
+                </StackPanel>
+
+                <!-- Game Screen -->
+                <StackPanel Visibility="{Binding IsGameRunning, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <TextBlock Text="Calculate:" HorizontalAlignment="Center" FontSize="18" Foreground="{StaticResource TextMutedBrush}"/>
+                    <TextBlock Text="{Binding CurrentQuestion.Expression}" FontSize="64" HorizontalAlignment="Center" Margin="0,20,0,30" FontWeight="Bold"/>
+
+                    <TextBox Text="{Binding UserInput, UpdateSourceTrigger=PropertyChanged}" 
+                             FontSize="32" 
+                             HorizontalContentAlignment="Center"
+                             Padding="10"
+                             Background="{StaticResource SurfaceLightBrush}"
+                             Foreground="White"
+                             BorderThickness="0">
+                        <TextBox.InputBindings>
+                            <KeyBinding Key="Enter" Command="{Binding SubmitCommand}"/>
+                        </TextBox.InputBindings>
+                    </TextBox>
+
+                    <TextBlock Text="{Binding TimerText}" FontSize="36" HorizontalAlignment="Center" Margin="0,20,0,0" Foreground="{StaticResource WarningBrush}"/>
+                    
+                    <TextBlock Text="{Binding FeedbackMessage}" FontSize="24" HorizontalAlignment="Center" Margin="0,20,0,0" Foreground="{StaticResource WarningBrush}"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+        
+    </Grid>
+</UserControl>

@@ -1,0 +1,74 @@
+﻿<Window x:Class="MollymawkApp.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:MollymawkApp.ViewModels;assembly=MollymawkApp.ViewModels"
+        xmlns:modVm="clr-namespace:MollymawkApp.ViewModels.Modules;assembly=MollymawkApp.ViewModels"
+        xmlns:views="clr-namespace:MollymawkApp.UI.Views.Modules"
+        xmlns:genViews="clr-namespace:MollymawkApp.UI.Views"
+        mc:Ignorable="d"
+        Title="{Binding Title}" Height="768" Width="1024"
+        WindowStartupLocation="CenterScreen"
+        Background="#121212">
+    
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type modVm:ArithmeticViewModel}">
+            <views:ArithmeticView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type modVm:NumberSequenceViewModel}">
+            <views:NumberSequenceView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type modVm:AuditoryViewModel}">
+            <views:AuditoryView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type modVm:EnhancedAuditoryViewModel}">
+            <views:EnhancedAuditoryView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ResultsViewModel}">
+            <genViews:ResultsView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+            <genViews:SettingsView/>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid Background="{StaticResource BackgroundBrush}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar -->
+        <Border Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource SurfaceLightBrush}" BorderThickness="0,0,1,0">
+            <StackPanel Margin="15">
+                <!-- Branding -->
+                <StackPanel Orientation="Horizontal" Margin="0,20,0,40" HorizontalAlignment="Center">
+                    <TextBlock Text="MOLLYMAWK" Style="{StaticResource Header2}" Foreground="White" VerticalAlignment="Center"/>
+                </StackPanel>
+                
+                <TextBlock Text="MODULES" Style="{StaticResource BodyText}" Foreground="{StaticResource TextMutedBrush}" FontSize="12" Margin="5,0,0,10" FontWeight="SemiBold"/>
+                
+                <Button Content="🔢 Arithmetic" Command="{Binding NavigateToArithmeticCommand}" Style="{StaticResource NavButton}"/>
+                <Button Content="📊 Number Sequence" Command="{Binding NavigateToSequenceCommand}" Style="{StaticResource NavButton}"/>
+                <Button Content="🎧 Auditory Memory" Command="{Binding NavigateToAuditoryCommand}" Style="{StaticResource NavButton}"/>
+
+                <Separator Background="{StaticResource SurfaceLightBrush}" Margin="0,20"/>
+                
+                <Button Command="{Binding StartFullAssessmentCommand}" Background="{StaticResource PrimaryBrush}" Style="{StaticResource PrimaryButton}" Margin="0,5">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="🚀 START ASSESSMENT" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Separator Background="{StaticResource SurfaceLightBrush}" Margin="0,20"/>
+                
+                <Button Content="⚙ Settings" Command="{Binding NavigateToSettingsCommand}" Style="{StaticResource NavButton}"/>
+                
+            </StackPanel>
+        </Border>
+
+        <!-- Content Area -->
+        <ContentControl Grid.Column="1" Content="{Binding CurrentView}" Margin="0"/>
+    </Grid>
+</Window>

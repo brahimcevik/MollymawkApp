@@ -1,0 +1,88 @@
+<UserControl x:Class="MollymawkApp.UI.Views.Modules.AuditoryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:MollymawkApp.ViewModels.Modules;assembly=MollymawkApp.ViewModels"
+             mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance Type=vm:AuditoryViewModel}"
+             Background="#1E1E1E">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#007ACC"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Background="#2D2D30" Padding="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="{Binding Title}" FontSize="24" FontWeight="Bold"/>
+                <TextBlock Grid.Column="1" Text="{Binding ScoreText}" FontSize="18" Foreground="#00FF00"/>
+            </Grid>
+        </Border>
+
+        <!-- Game Area -->
+        <Grid Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <StackPanel Width="600">
+                
+                <!-- Start Screen -->
+                <StackPanel Visibility="{Binding IsGameRunning, Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+                     <Button Command="{Binding StartCommand}" Content="START AUDIO TEST" FontSize="32" Padding="20"/>
+                     <TextBlock Text="Ensure your speakers are on!" HorizontalAlignment="Center" Margin="0,10,0,0" Foreground="Gray"/>
+                </StackPanel>
+
+                <!-- Game Screen -->
+                <StackPanel Visibility="{Binding IsGameRunning, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    
+                    <!-- Listening Indicator -->
+                    <StackPanel Visibility="{Binding IsListening, Converter={StaticResource BooleanToVisibilityConverter}}">
+                         <TextBlock Text="🔊 Listening..." FontSize="48" HorizontalAlignment="Center" Foreground="#00CCFF" FontWeight="Bold"/>
+                         <TextBlock Text="Listen carefully to the numbers." HorizontalAlignment="Center" FontSize="18" Margin="0,10,0,0" Foreground="#AAAAAA"/>
+                    </StackPanel>
+
+                    <!-- Input Area (Visible when NOT listening) -->
+                    <StackPanel Visibility="{Binding IsListening, Converter={StaticResource BooleanToVisibilityConverter}, ConverterParameter=Inverse}">
+                        <TextBlock Text="{Binding PromptText}" FontSize="32" HorizontalAlignment="Center" Margin="0,0,0,30" Foreground="#00CCFF" FontWeight="Bold"/>
+
+                        <TextBlock Text="Enter Count:" HorizontalAlignment="Center" FontSize="16" Foreground="#AAAAAA"/>
+                        <TextBox Text="{Binding UserInput, UpdateSourceTrigger=PropertyChanged}" 
+                                 FontSize="24" 
+                                 HorizontalContentAlignment="Center"
+                                 Padding="10"
+                                 Width="150"
+                                 Margin="0,5,0,0">
+                            <TextBox.InputBindings>
+                                <KeyBinding Key="Enter" Command="{Binding SubmitCommand}"/>
+                            </TextBox.InputBindings>
+                        </TextBox>
+                        
+                        <TextBlock Text="{Binding TimerText}" FontSize="36" HorizontalAlignment="Center" Margin="0,20,0,0" Foreground="Yellow"/>
+                    </StackPanel>
+
+                    <TextBlock Text="{Binding FeedbackMessage}" FontSize="24" HorizontalAlignment="Center" Margin="0,20,0,0" Foreground="Orange"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+        
+    </Grid>
+</UserControl>

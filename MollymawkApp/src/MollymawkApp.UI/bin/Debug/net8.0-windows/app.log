@@ -1,0 +1,1170 @@
+[2025-12-28 17:58:54.491] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 17:58:54.507] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 17:58:54.508] App.xaml.cs: Generator resolved
+[2025-12-28 17:58:54.508] App.xaml.cs: Timer resolved
+[2025-12-28 17:58:54.509] App.xaml.cs: Scoring resolved
+[2025-12-28 17:58:54.510] App.xaml.cs: Repository resolved
+[2025-12-28 17:58:54.511] App.xaml.cs: IAudioService factory started
+[2025-12-28 17:58:54.512] App.xaml.cs: SettingsService retrieved
+[2025-12-28 17:58:54.536] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 17:58:54.537] App.xaml.cs: Loading settings...
+[2025-12-28 18:33:21.587] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:33:21.608] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:33:21.608] App.xaml.cs: Generator resolved
+[2025-12-28 18:33:21.609] App.xaml.cs: Timer resolved
+[2025-12-28 18:33:21.609] App.xaml.cs: Scoring resolved
+[2025-12-28 18:33:21.609] App.xaml.cs: Repository resolved
+[2025-12-28 18:33:21.610] App.xaml.cs: IAudioService factory started
+[2025-12-28 18:33:21.611] App.xaml.cs: SettingsService retrieved
+[2025-12-28 18:33:21.662] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 18:33:21.663] App.xaml.cs: Loading settings...
+[2025-12-28 18:33:21.739] App.xaml.cs: Settings loaded
+[2025-12-28 18:33:21.740] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 18:33:21.741] App.xaml.cs: AudioService resolved
+[2025-12-28 18:33:21.742] App.xaml.cs: FlowService resolved
+[2025-12-28 18:33:21.742] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:33:21.743] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:33:21.744] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:33:21.744] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:33:21.745] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:33:21.745] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:33:21.745] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:33:21.746] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:33:21.746] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:33:21.746] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:33:21.747] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:33:21.747] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:33:21.748] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:33:21.748] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:33:21.749] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:33:21.752] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:33:21.753] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:33:21.754] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:33:21.755] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:33:21.756] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:35:00.504] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:35:00.517] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:35:00.517] App.xaml.cs: Generator resolved
+[2025-12-28 18:35:00.517] App.xaml.cs: Timer resolved
+[2025-12-28 18:35:00.518] App.xaml.cs: Scoring resolved
+[2025-12-28 18:35:00.518] App.xaml.cs: Repository resolved
+[2025-12-28 18:35:00.520] App.xaml.cs: IAudioService factory started
+[2025-12-28 18:35:00.520] App.xaml.cs: SettingsService retrieved
+[2025-12-28 18:35:00.543] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 18:35:00.543] App.xaml.cs: Loading settings...
+[2025-12-28 18:35:00.567] App.xaml.cs: Settings loaded
+[2025-12-28 18:35:00.568] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 18:35:00.569] App.xaml.cs: AudioService resolved
+[2025-12-28 18:35:00.569] App.xaml.cs: FlowService resolved
+[2025-12-28 18:35:00.570] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:35:00.571] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:35:00.571] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:35:00.571] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:35:00.572] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:35:00.572] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:35:00.573] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:35:00.573] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:35:00.573] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:35:00.574] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:35:00.574] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:35:00.574] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:35:00.575] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:35:00.575] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:35:00.576] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:35:00.578] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:35:00.579] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:35:00.579] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:35:00.579] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:35:00.581] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:39:08.711] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:39:08.717] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:39:08.718] App.xaml.cs: Generator resolved
+[2025-12-28 18:39:08.719] App.xaml.cs: Timer resolved
+[2025-12-28 18:39:08.719] App.xaml.cs: Scoring resolved
+[2025-12-28 18:39:08.720] App.xaml.cs: Repository resolved
+[2025-12-28 18:39:08.721] App.xaml.cs: IAudioService factory started
+[2025-12-28 18:39:08.722] App.xaml.cs: SettingsService retrieved
+[2025-12-28 18:39:08.751] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 18:39:08.752] App.xaml.cs: Loading settings...
+[2025-12-28 18:39:08.799] App.xaml.cs: Settings loaded
+[2025-12-28 18:39:08.800] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 18:39:08.801] App.xaml.cs: AudioService resolved
+[2025-12-28 18:39:08.801] App.xaml.cs: FlowService resolved
+[2025-12-28 18:39:08.802] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:39:08.803] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:39:08.803] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:39:08.803] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:39:08.804] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:39:08.804] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:39:08.804] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:39:08.805] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:39:08.805] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:39:08.806] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:39:08.806] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:39:08.807] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:39:08.807] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:39:08.808] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:39:08.808] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:39:08.810] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:39:08.811] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:39:08.811] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:39:08.811] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:39:08.812] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:40:37.299] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:40:37.300] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:40:37.301] App.xaml.cs: Generator resolved
+[2025-12-28 18:40:37.302] App.xaml.cs: Timer resolved
+[2025-12-28 18:40:37.303] App.xaml.cs: Scoring resolved
+[2025-12-28 18:40:37.304] App.xaml.cs: Repository resolved
+[2025-12-28 18:40:37.305] App.xaml.cs: AudioService resolved
+[2025-12-28 18:40:37.305] App.xaml.cs: FlowService resolved
+[2025-12-28 18:40:37.306] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:40:37.306] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:40:37.307] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:40:37.307] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:40:37.308] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:40:37.308] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:40:37.308] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:40:37.309] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:40:37.309] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:40:37.309] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:40:37.310] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:40:37.310] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:40:37.310] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:40:37.310] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:40:37.311] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:40:37.311] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:40:37.312] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:40:37.313] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:40:37.313] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:40:37.313] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:43:40.234] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:43:40.250] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:43:40.251] App.xaml.cs: Generator resolved
+[2025-12-28 18:43:40.251] App.xaml.cs: Timer resolved
+[2025-12-28 18:43:40.252] App.xaml.cs: Scoring resolved
+[2025-12-28 18:43:40.252] App.xaml.cs: Repository resolved
+[2025-12-28 18:43:40.253] App.xaml.cs: IAudioService factory started
+[2025-12-28 18:43:40.253] App.xaml.cs: SettingsService retrieved
+[2025-12-28 18:43:40.284] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 18:43:40.284] App.xaml.cs: Loading settings...
+[2025-12-28 18:43:40.325] App.xaml.cs: Settings loaded
+[2025-12-28 18:43:40.326] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 18:43:40.326] App.xaml.cs: AudioService resolved
+[2025-12-28 18:43:40.327] App.xaml.cs: FlowService resolved
+[2025-12-28 18:43:40.327] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:43:40.328] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:43:40.328] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:43:40.329] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:43:40.329] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:43:40.330] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:43:40.330] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:43:40.331] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:43:40.331] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:43:40.332] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:43:40.332] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:43:40.332] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:43:40.332] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:43:40.333] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:43:40.333] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:43:40.334] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:43:40.334] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:43:40.334] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:43:40.335] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:43:40.336] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:43:44.255] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:43:44.256] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:43:44.257] App.xaml.cs: Generator resolved
+[2025-12-28 18:43:44.258] App.xaml.cs: Timer resolved
+[2025-12-28 18:43:44.258] App.xaml.cs: Scoring resolved
+[2025-12-28 18:43:44.259] App.xaml.cs: Repository resolved
+[2025-12-28 18:43:44.259] App.xaml.cs: AudioService resolved
+[2025-12-28 18:43:44.259] App.xaml.cs: FlowService resolved
+[2025-12-28 18:43:44.260] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:43:44.260] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:43:44.260] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:43:44.261] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:43:44.261] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:43:44.261] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:43:44.262] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:43:44.262] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:43:44.262] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:43:44.263] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:43:44.263] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:43:44.263] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:43:44.264] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:43:44.265] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:43:44.265] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:43:44.265] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:43:44.266] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:43:44.266] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:43:44.266] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:43:44.267] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:46:38.639] MainViewModel: NavigateToSettings started
+[2025-12-28 18:46:38.695] MainViewModel: NavigateToSettings completed
+[2025-12-28 18:47:06.380] MainViewModel: NavigateToSettings started
+[2025-12-28 18:47:06.440] MainViewModel: NavigateToSettings completed
+[2025-12-28 18:49:10.130] MainViewModel: NavigateToSettings started
+[2025-12-28 18:49:10.192] MainViewModel: NavigateToSettings completed
+[2025-12-28 18:49:10.195] SettingsView: Constructor started
+[2025-12-28 18:49:10.218] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.220] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.253] SettingsView: Constructor started
+[2025-12-28 18:49:10.256] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.260] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.270] SettingsView: Constructor started
+[2025-12-28 18:49:10.272] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.273] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.310] SettingsView: Constructor started
+[2025-12-28 18:49:10.315] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.316] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.332] SettingsView: Constructor started
+[2025-12-28 18:49:10.335] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.336] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.374] SettingsView: Constructor started
+[2025-12-28 18:49:10.379] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.381] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.398] SettingsView: Constructor started
+[2025-12-28 18:49:10.402] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.404] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.426] SettingsView: Constructor started
+[2025-12-28 18:49:10.430] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.431] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.458] SettingsView: Constructor started
+[2025-12-28 18:49:10.461] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.462] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.485] SettingsView: Constructor started
+[2025-12-28 18:49:10.488] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.489] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.509] SettingsView: Constructor started
+[2025-12-28 18:49:10.513] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.514] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.534] SettingsView: Constructor started
+[2025-12-28 18:49:10.537] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.538] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.568] SettingsView: Constructor started
+[2025-12-28 18:49:10.573] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.574] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.601] SettingsView: Constructor started
+[2025-12-28 18:49:10.606] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:49:10.608] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, Uri baseUri)
+   at System.Windows.FrameworkTemplate.LoadTemplateXaml(XamlReader templateReader, XamlObjectWriter currentWriter)
+   at System.Windows.FrameworkTemplate.LoadOptimizedTemplateContent(DependencyObject container, IComponentConnector componentConnector, IStyleConnector styleConnector, List`1 affectedChildren, UncommonField`1 templatedNonFeChildrenField)
+   at System.Windows.FrameworkTemplate.LoadContent(DependencyObject container, List`1 affectedChildren)
+   at System.Windows.StyleHelper.ApplyTemplateContent(UncommonField`1 dataField, DependencyObject container, FrameworkElementFactory templateRoot, Int32 lastChildIndex, HybridDictionary childIndexFromChildID, FrameworkTemplate frameworkTemplate)
+   at System.Windows.FrameworkTemplate.ApplyTemplateContent(UncommonField`1 templateDataField, FrameworkElement container)
+   at System.Windows.FrameworkElement.ApplyTemplate()
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Control.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Grid.MeasureCell(Int32 cell, Boolean forceInfinityV)
+   at System.Windows.Controls.Grid.MeasureCellsGroup(Int32 cellsHead, Size referenceSize, Boolean ignoreDesiredSizeU, Boolean forceInfinityV, Boolean& hasDesiredSizeUChanged)
+   at System.Windows.Controls.Grid.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at MS.Internal.Helper.MeasureElementWithSingleChild(UIElement element, Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Decorator.MeasureOverride(Size constraint)
+   at System.Windows.Documents.AdornerDecorator.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Controls.Border.MeasureOverride(Size constraint)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.Window.MeasureOverrideHelper(Size constraint)
+   at System.Windows.Window.MeasureOverride(Size availableSize)
+   at System.Windows.FrameworkElement.MeasureCore(Size availableSize)
+   at System.Windows.UIElement.Measure(Size availableSize)
+   at System.Windows.ContextLayoutManager.UpdateLayout()
+   at System.Windows.ContextLayoutManager.UpdateLayoutCallback(Object arg)
+   at System.Windows.Media.MediaContext.FireInvokeOnRenderCallbacks()
+   at System.Windows.Media.MediaContext.RenderMessageHandlerCore(Object resizedCompositionTarget)
+   at System.Windows.Media.MediaContext.RenderMessageHandler(Object resizedCompositionTarget)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 18:49:10.630] SettingsView: Constructor started
+[2025-12-28 18:49:10.635] [ERROR] SettingsView: InitializeComponent failed
+Exception: XamlParseException: ''System.Windows.FrameworkElement.Style' özelliğini ayarlama işlemi özel durum döndürdü.' Satır numarası '62' ve satır konumu '26'.
+StackTrace:    at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at MollymawkApp.UI.Views.SettingsView.InitializeComponent() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml:line 1
+   at MollymawkApp.UI.Views.SettingsView..ctor() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.UI\Views\SettingsView.xaml.cs:line 12
+[2025-12-28 18:51:39.078] MainViewModel: NavigateToSettings started
+[2025-12-28 18:51:39.145] MainViewModel: NavigateToSettings completed
+[2025-12-28 18:51:39.150] SettingsView: Constructor started
+[2025-12-28 18:51:39.165] SettingsView: InitializeComponent completed
+[2025-12-28 18:51:59.560] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:51:59.562] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:51:59.564] App.xaml.cs: Generator resolved
+[2025-12-28 18:51:59.564] App.xaml.cs: Timer resolved
+[2025-12-28 18:51:59.565] App.xaml.cs: Scoring resolved
+[2025-12-28 18:51:59.565] App.xaml.cs: Repository resolved
+[2025-12-28 18:51:59.566] App.xaml.cs: IAudioService factory started
+[2025-12-28 18:51:59.567] App.xaml.cs: SettingsService retrieved
+[2025-12-28 18:51:59.600] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 18:51:59.600] App.xaml.cs: Loading settings...
+[2025-12-28 18:51:59.602] App.xaml.cs: Settings loaded
+[2025-12-28 18:51:59.603] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 18:51:59.603] App.xaml.cs: AudioService resolved
+[2025-12-28 18:51:59.603] App.xaml.cs: FlowService resolved
+[2025-12-28 18:51:59.604] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:51:59.605] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:51:59.605] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:51:59.605] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:51:59.606] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:51:59.606] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:51:59.606] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:51:59.606] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:51:59.607] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:51:59.607] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:51:59.607] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:51:59.607] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:51:59.608] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:51:59.608] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:51:59.608] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:51:59.609] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:51:59.610] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:51:59.610] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:51:59.610] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:51:59.610] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:52:03.032] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 18:52:03.038] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 18:52:03.039] App.xaml.cs: Generator resolved
+[2025-12-28 18:52:03.039] App.xaml.cs: Timer resolved
+[2025-12-28 18:52:03.040] App.xaml.cs: Scoring resolved
+[2025-12-28 18:52:03.040] App.xaml.cs: Repository resolved
+[2025-12-28 18:52:03.041] App.xaml.cs: AudioService resolved
+[2025-12-28 18:52:03.041] App.xaml.cs: FlowService resolved
+[2025-12-28 18:52:03.041] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 18:52:03.042] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 18:52:03.042] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 18:52:03.042] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 18:52:03.043] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 18:52:03.043] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 18:52:03.044] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 18:52:03.044] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 18:52:03.044] EnhancedAuditoryViewModel: Title set
+[2025-12-28 18:52:03.045] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 18:52:03.045] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 18:52:03.045] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 18:52:03.046] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 18:52:03.046] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 18:52:03.046] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 18:52:03.047] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 18:52:03.047] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 18:52:03.048] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 18:52:03.048] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 18:52:03.049] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 18:52:13.224] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+StackTrace:    at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at MollymawkApp.Data.Repositories.ResultRepository.AddResultAsync(ModuleResult result) in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\Repositories\ResultRepository.cs:line 21
+   at MollymawkApp.ViewModels.Modules.ArithmeticViewModel.FinishGame() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\Modules\ArithmeticViewModel.cs:line 107
+   at System.Threading.Tasks.Task.<>c.<ThrowAsync>b__128_0(Object state)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 19:13:18.709] MainViewModel: NavigateToSettings started
+[2025-12-28 19:13:18.776] MainViewModel: NavigateToSettings completed
+[2025-12-28 19:13:18.782] SettingsView: Constructor started
+[2025-12-28 19:13:18.793] SettingsView: InitializeComponent completed
+[2025-12-28 19:16:36.224] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 19:16:36.226] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 19:16:36.227] App.xaml.cs: Generator resolved
+[2025-12-28 19:16:36.228] App.xaml.cs: Timer resolved
+[2025-12-28 19:16:36.229] App.xaml.cs: Scoring resolved
+[2025-12-28 19:16:36.230] App.xaml.cs: Repository resolved
+[2025-12-28 19:16:36.231] App.xaml.cs: IAudioService factory started
+[2025-12-28 19:16:36.232] App.xaml.cs: SettingsService retrieved
+[2025-12-28 19:16:36.258] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 19:16:36.259] App.xaml.cs: Loading settings...
+[2025-12-28 19:16:36.260] App.xaml.cs: Settings loaded
+[2025-12-28 19:16:36.261] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 19:16:36.261] App.xaml.cs: AudioService resolved
+[2025-12-28 19:16:36.261] App.xaml.cs: FlowService resolved
+[2025-12-28 19:16:36.261] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 19:16:36.262] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 19:16:36.263] EnhancedAuditoryViewModel: Title set
+[2025-12-28 19:16:36.263] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 19:16:36.263] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 19:16:36.263] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 19:16:36.263] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 19:16:36.264] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 19:16:36.264] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 19:16:36.265] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 19:16:36.265] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 19:16:36.265] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 19:16:36.265] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 19:16:36.266] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 19:19:07.556] MainViewModel: NavigateToSettings started
+[2025-12-28 19:19:07.560] MainViewModel: NavigateToSettings completed
+[2025-12-28 19:19:07.562] SettingsView: Constructor started
+[2025-12-28 19:19:07.564] SettingsView: InitializeComponent completed
+[2025-12-28 19:19:10.856] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 19:19:10.857] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 19:19:10.859] App.xaml.cs: Generator resolved
+[2025-12-28 19:19:10.860] App.xaml.cs: Timer resolved
+[2025-12-28 19:19:10.861] App.xaml.cs: Scoring resolved
+[2025-12-28 19:19:10.862] App.xaml.cs: Repository resolved
+[2025-12-28 19:19:10.864] App.xaml.cs: AudioService resolved
+[2025-12-28 19:19:10.865] App.xaml.cs: FlowService resolved
+[2025-12-28 19:19:10.866] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 19:19:10.867] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 19:19:10.868] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 19:19:10.869] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 19:19:10.869] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 19:19:10.870] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 19:19:10.870] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 19:19:10.871] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 19:19:10.872] EnhancedAuditoryViewModel: Title set
+[2025-12-28 19:19:10.873] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 19:19:10.874] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 19:19:10.874] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 19:19:10.875] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 19:19:10.876] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 19:19:10.877] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 19:19:10.878] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 19:19:10.879] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 19:19:10.880] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 19:19:10.881] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 19:19:10.882] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 19:19:25.444] [ERROR] FATAL CRASH: Unhandled Exception
+Exception: NullReferenceException: Object reference not set to an instance of an object.
+StackTrace:    at MollymawkApp.ViewModels.Modules.EnhancedAuditoryViewModel.ShowTaskPrompt() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\Modules\EnhancedAuditoryViewModel.cs:line 255
+   at MollymawkApp.ViewModels.Modules.EnhancedAuditoryViewModel.OnAudioCompleted(Object sender, EventArgs e) in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\Modules\EnhancedAuditoryViewModel.cs:line 234
+   at System.Threading.Tasks.Task.<>c.<ThrowAsync>b__128_0(Object state)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[2025-12-28 19:22:20.220] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 19:22:20.235] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 19:22:20.236] App.xaml.cs: Generator resolved
+[2025-12-28 19:22:20.236] App.xaml.cs: Timer resolved
+[2025-12-28 19:22:20.237] App.xaml.cs: Scoring resolved
+[2025-12-28 19:22:20.237] App.xaml.cs: Repository resolved
+[2025-12-28 19:22:20.238] App.xaml.cs: IAudioService factory started
+[2025-12-28 19:22:20.239] App.xaml.cs: SettingsService retrieved
+[2025-12-28 19:22:20.270] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 19:22:20.270] App.xaml.cs: Loading settings...
+[2025-12-28 19:22:20.309] App.xaml.cs: Settings loaded
+[2025-12-28 19:22:20.310] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 19:22:20.310] App.xaml.cs: AudioService resolved
+[2025-12-28 19:22:20.310] App.xaml.cs: FlowService resolved
+[2025-12-28 19:22:20.311] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 19:22:20.312] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 19:22:20.312] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 19:22:20.313] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 19:22:20.313] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 19:22:20.313] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 19:22:20.314] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 19:22:20.314] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 19:22:20.314] EnhancedAuditoryViewModel: Title set
+[2025-12-28 19:22:20.315] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 19:22:20.315] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 19:22:20.315] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 19:22:20.316] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 19:22:20.316] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 19:22:20.317] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 19:22:20.319] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 19:22:20.319] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 19:22:20.320] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 19:22:20.320] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 19:22:20.321] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 19:23:27.946] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 19:23:27.961] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 19:23:27.962] App.xaml.cs: Generator resolved
+[2025-12-28 19:23:27.962] App.xaml.cs: Timer resolved
+[2025-12-28 19:23:27.962] App.xaml.cs: Scoring resolved
+[2025-12-28 19:23:27.963] App.xaml.cs: Repository resolved
+[2025-12-28 19:23:27.964] App.xaml.cs: IAudioService factory started
+[2025-12-28 19:23:27.965] App.xaml.cs: SettingsService retrieved
+[2025-12-28 19:23:27.993] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 19:23:27.994] App.xaml.cs: Loading settings...
+[2025-12-28 19:23:28.027] App.xaml.cs: Settings loaded
+[2025-12-28 19:23:28.028] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 19:23:28.028] App.xaml.cs: AudioService resolved
+[2025-12-28 19:23:28.029] App.xaml.cs: FlowService resolved
+[2025-12-28 19:23:28.029] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 19:23:28.030] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 19:23:28.031] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 19:23:28.031] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 19:23:28.032] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 19:23:28.032] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 19:23:28.033] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 19:23:28.033] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 19:23:28.033] EnhancedAuditoryViewModel: Title set
+[2025-12-28 19:23:28.034] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 19:23:28.034] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 19:23:28.035] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 19:23:28.036] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 19:23:28.036] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 19:23:28.037] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 19:23:28.039] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 19:23:28.039] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 19:23:28.040] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 19:23:28.040] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 19:23:28.042] MainViewModel: CurrentView set to EnhancedAuditoryViewModel
+[2025-12-28 20:05:53.687] MainViewModel: NavigateToAuditory - Getting EnhancedAuditoryViewModel from DI
+[2025-12-28 20:05:53.701] App.xaml.cs: Creating EnhancedAuditoryViewModel - Starting DI resolution
+[2025-12-28 20:05:53.702] App.xaml.cs: Generator resolved
+[2025-12-28 20:05:53.703] App.xaml.cs: Timer resolved
+[2025-12-28 20:05:53.703] App.xaml.cs: Scoring resolved
+[2025-12-28 20:05:53.704] App.xaml.cs: Repository resolved
+[2025-12-28 20:05:53.705] App.xaml.cs: IAudioService factory started
+[2025-12-28 20:05:53.705] App.xaml.cs: SettingsService retrieved
+[2025-12-28 20:05:53.734] App.xaml.cs: EnhancedWindowsAudioService retrieved
+[2025-12-28 20:05:53.735] App.xaml.cs: Loading settings...
+[2025-12-28 20:05:53.767] App.xaml.cs: Settings loaded
+[2025-12-28 20:05:53.767] App.xaml.cs: Using Windows TTS fallback
+[2025-12-28 20:05:53.768] App.xaml.cs: AudioService resolved
+[2025-12-28 20:05:53.768] App.xaml.cs: FlowService resolved
+[2025-12-28 20:05:53.769] App.xaml.cs: All dependencies resolved, creating EnhancedAuditoryViewModel
+[2025-12-28 20:05:53.769] EnhancedAuditoryViewModel: Constructor started
+[2025-12-28 20:05:53.770] EnhancedAuditoryViewModel: Generator assigned
+[2025-12-28 20:05:53.770] EnhancedAuditoryViewModel: Timer assigned
+[2025-12-28 20:05:53.770] EnhancedAuditoryViewModel: Scoring assigned
+[2025-12-28 20:05:53.770] EnhancedAuditoryViewModel: Repository assigned
+[2025-12-28 20:05:53.770] EnhancedAuditoryViewModel: AudioService assigned
+[2025-12-28 20:05:53.771] EnhancedAuditoryViewModel: FlowService assigned
+[2025-12-28 20:05:53.771] EnhancedAuditoryViewModel: Title set
+[2025-12-28 20:05:53.772] EnhancedAuditoryViewModel: Timer.Tick event subscribed
+[2025-12-28 20:05:53.772] EnhancedAuditoryViewModel: Timer.TimeExpired event subscribed
+[2025-12-28 20:05:53.773] EnhancedAuditoryViewModel: AudioService.AudioCompleted event subscribed
+[2025-12-28 20:05:53.773] EnhancedAuditoryViewModel: AudioService.AudioStarted event subscribed
+[2025-12-28 20:05:53.773] EnhancedAuditoryViewModel: SubmitCommand created
+[2025-12-28 20:05:53.774] EnhancedAuditoryViewModel: StartCommand created
+[2025-12-28 20:05:53.776] EnhancedAuditoryViewModel: Properties initialized
+[2025-12-28 20:05:53.782] EnhancedAuditoryViewModel: Constructor completed successfully
+[2025-12-28 20:05:53.782] App.xaml.cs: EnhancedAuditoryViewModel created successfully
+[2025-12-28 20:05:53.783] MainViewModel: EnhancedAuditoryViewModel retrieved successfully
+[2025-12-28 20:05:53.783] MainViewModel: CurrentView set to EnhancedAuditoryViewModel

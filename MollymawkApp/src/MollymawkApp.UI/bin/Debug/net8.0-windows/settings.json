@@ -1,0 +1,15 @@
+{
+  "IsDarkTheme": true,
+  "ArithmeticQuestionCount": 5,
+  "NumberSequenceQuestionCount": 5,
+  "AuditoryQuestionCount": 5,
+  "ArithmeticTimeLimit": 20,
+  "NumberSequenceTimeLimit": 20,
+  "AuditoryTimeLimit": 20,
+  "TTSRate": 0,
+  "AzureTtsApiKey": "",
+  "AzureTtsRegion": "",
+  "PreferredVoice": "en-US-AriaNeural",
+  "EnableBackgroundNoise": false,
+  "UseAzureTts": false
+}

@@ -1,0 +1,113 @@
+<UserControl x:Class="MollymawkApp.UI.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:MollymawkApp.ViewModels;assembly=MollymawkApp.ViewModels"
+             mc:Ignorable="d" 
+             d:DataContext="{d:DesignInstance Type=vm:SettingsViewModel}"
+             Background="{StaticResource BackgroundBrush}">
+    
+    <Grid Margin="40">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Settings" Style="{StaticResource Header1}" Margin="0,0,0,30"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Width="600" HorizontalAlignment="Left" Grid.IsSharedSizeScope="True">
+                
+                <TextBlock Text="Time Limits (Seconds)" Style="{StaticResource Header2}" Margin="0,0,0,20" Foreground="{StaticResource PrimaryBrush}"/>
+
+                <!-- Arithmetic -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Arithmetic Module:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding ArithmeticTimeLimit}" Width="100" HorizontalAlignment="Left" Padding="5"/>
+                </Grid>
+
+                <!-- Sequence -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Number Sequence Module:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding NumberSequenceTimeLimit}" Width="100" HorizontalAlignment="Left" Padding="5"/>
+                </Grid>
+
+                <!-- Auditory -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Auditory Memory Module:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding AuditoryTimeLimit}" Width="100" HorizontalAlignment="Left" Padding="5"/>
+                </Grid>
+
+                <TextBlock Text="Note: Changes will apply to the next test session." Style="{StaticResource BodyText}" Foreground="{StaticResource TextMutedBrush}" Margin="0,20,0,0"/>
+
+                <!-- Azure TTS Configuration -->
+                <TextBlock Text="Azure Text-to-Speech (Optional)" Style="{StaticResource Header2}" Margin="0,40,0,20" Foreground="{StaticResource PrimaryBrush}"/>
+
+                <CheckBox Content="Use Azure Cognitive Services TTS (Requires API Key)" 
+                         IsChecked="{Binding UseAzureTts}" 
+                         Margin="0,0,0,15" 
+                         Style="{StaticResource CheckBoxStyle}"/>
+
+                <Grid Margin="0,0,0,15" IsEnabled="{Binding UseAzureTts}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="API Key:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding AzureTtsApiKey}" Width="300" HorizontalAlignment="Left" Padding="5"
+                            ToolTip="Your Azure Cognitive Services API Key (stored locally)"/>
+                </Grid>
+
+                <Grid Margin="0,0,0,15" IsEnabled="{Binding UseAzureTts}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Region:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding AzureTtsRegion}" Width="200" HorizontalAlignment="Left" Padding="5" 
+                            ToolTip="e.g., eastus, westus2"/>
+                </Grid>
+
+                <Grid Margin="0,0,0,15" IsEnabled="{Binding UseAzureTts}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" SharedSizeGroup="Label"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Voice:" Style="{StaticResource BodyText}" VerticalAlignment="Center" Margin="0,0,20,0"/>
+                    <TextBox Grid.Column="1" Text="{Binding PreferredVoice}" Width="200" HorizontalAlignment="Left" Padding="5"
+                            ToolTip="e.g., en-US-AriaNeural"/>
+                </Grid>
+
+                <CheckBox Content="Enable Background Noise (Expert Level)" 
+                         IsChecked="{Binding EnableBackgroundNoise}" 
+                         Margin="0,0,0,15" 
+                         Style="{StaticResource CheckBoxStyle}"/>
+
+                <TextBlock Text="Azure TTS provides higher quality voices and precise audio completion events. Leave unchecked to use Windows TTS (offline)." 
+                          Style="{StaticResource BodyText}" 
+                          Foreground="{StaticResource TextMutedBrush}" 
+                          TextWrapping="Wrap" 
+                          Margin="0,10,0,0"/>
+
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button Command="{Binding SaveCommand}" Content="SAVE SETTINGS" Style="{StaticResource PrimaryButton}" Width="150"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

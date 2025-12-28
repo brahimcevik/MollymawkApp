@@ -1,0 +1,12 @@
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.AssemblyInfoInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.AssemblyInfo.cs
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\bin\Debug\net8.0\MollymawkApp.Core.deps.json
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\bin\Debug\net8.0\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\bin\Debug\net8.0\MollymawkApp.Core.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\refint\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\ref\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Core\obj\Debug\net8.0\MollymawkApp.Core.csproj.AssemblyReference.cache

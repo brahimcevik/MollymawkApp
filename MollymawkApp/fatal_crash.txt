@@ -1,0 +1,9 @@
+Time: 28.12.2025 19:19:25
+Exception: Object reference not set to an instance of an object.
+
+Stack Trace:
+   at MollymawkApp.ViewModels.Modules.EnhancedAuditoryViewModel.ShowTaskPrompt() in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\Modules\EnhancedAuditoryViewModel.cs:line 255
+   at MollymawkApp.ViewModels.Modules.EnhancedAuditoryViewModel.OnAudioCompleted(Object sender, EventArgs e) in C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.ViewModels\Modules\EnhancedAuditoryViewModel.cs:line 234
+   at System.Threading.Tasks.Task.<>c.<ThrowAsync>b__128_0(Object state)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)

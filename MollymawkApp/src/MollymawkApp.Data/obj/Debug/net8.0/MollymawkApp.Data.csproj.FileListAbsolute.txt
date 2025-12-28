@@ -1,0 +1,17 @@
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Data.deps.json
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Data.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Data.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Core.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Core.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.csproj.AssemblyReference.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.AssemblyInfoInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.AssemblyInfo.cs
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.csproj.CoreCompileInputs.cache
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\Mollymaw.BCF9DF72.Up2Date
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\refint\MollymawkApp.Data.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.pdb
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\ref\MollymawkApp.Data.dll
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\bin\Debug\net8.0\MollymawkApp.Data.runtimeconfig.json
+C:\Users\icevik\Documents\a\MollymawkApp\src\MollymawkApp.Data\obj\Debug\net8.0\MollymawkApp.Data.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Y6HZShGLuLk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\icevik\\Documents\\a\\MollymawkApp\\src\\MollymawkApp.ViewModels\\MollymawkApp.ViewModels.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\icevik\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
+    "C:\\Users\\icevik\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.1\\microsoft.extensions.dependencyinjection.10.0.1.nupkg.sha512",
+    "C:\\Users\\icevik\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\icevik\\.nuget\\packages\\system.speech\\10.0.1\\system.speech.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
